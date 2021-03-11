@@ -3,9 +3,8 @@
 
 ## Introductin
 **Garbage boy** is a sliding game that is based on the exercise of torso movement.  
-The player must move his or her torso to the right or left to move the game character to pick up trash on the ground and to dodge enemies.  
+The player must move his or her torso to the right or left to move the game character to pick up trash on the ground.  
 Each time the character collects rubbish it increases the total score; the aim of the game is to collect as much rubbish as possible to level up and win.  
-If an enemy touches the character, the game ends..
 
 ## Programming language
 the program we used was **python** and consequently the **pygame library**.  
