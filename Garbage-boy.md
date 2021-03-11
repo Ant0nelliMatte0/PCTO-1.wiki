@@ -1,21 +1,20 @@
 ## Garbage boy
 ![](https://github.com/Nicholas-Becchis/PCTO/blob/main/images/Title.png)
 
-## Intro
-**Garbage boy** è un gioco a scorrimento che si basa sull'esercizio di movimento del busto.  
-il giocatore deve muovere il busto verso destra o sinistra in modo da muovere il personaggio del gioco per raccogliere la spazzatura per terra e per schivare il nemici.  
-ogni volta che il personaggio raccoglie della spazzatura fa incrementare il punteggio totale; l'obiettivo del gioco è raccogliere più spazzatura possibile per salire di livello e vincere.  
-se un nemico tocca il personaggio, il gioco finisce.
+## Introductin
+**Garbage boy** is a sliding game that is based on the exercise of torso movement.  
+The player must move his or her torso to the right or left to move the game character to pick up trash on the ground and to dodge enemies.  
+Each time the character collects rubbish it increases the total score; the aim of the game is to collect as much rubbish as possible to level up and win.  
+If an enemy touches the character, the game ends..
 
-## Linguaggio di programmazione
-il programma che abbiamo usato è stato **python** e di conseguenza la **libreria pygame**.  
-abbiamo deciso di utilizzare python perchè lo abbiamo reputato più adatto alle nostre conoscenze informatiche.
-per creare i personaggi il programa utilizzato è stato **adobe photoshop**
+## Programming language
+the program we used was **python** and consequently the **pygame library**.  
+we decided to use python because we found it more suitable to our computer knowledge.
+to create the characters the program we used was **adobe photoshop**.
 
 ![](https://www.ambrix.net/wp-content/uploads/2020/06/python-logo-ambrix.png)
 
-il codice sorgente per il gioco si trova su [questo link]()
-## Rignraziamenti
+## Thanksgiving
 1. [Wondertech](http://www.wondertechweb.com/)  
 2. [Università di Genova](https://corsi.unige.it/9273)  
 3. [Associazione Italiana Sclerosi Multipla](https://www.aism.it/)  
